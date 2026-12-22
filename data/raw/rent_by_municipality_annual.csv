@@ -1,0 +1,305 @@
+ambit_territorial,codi_territorial,nom_territori,any,periode,habitatges,renda,tram_preus
+Municipi,08015,Badalona,2007,gener-desembre,1579,636.10,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2008,gener-desembre,2094,697.71,> 650 euros/mes
+Municipi,08015,Badalona,2009,gener-desembre,2569,668.76,> 650 euros/mes
+Municipi,08015,Badalona,2010,gener-desembre,2549,630.88,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2011,gener-desembre,2898,619.62,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2012,gener-desembre,3241,580.31,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2013,gener-desembre,3563,541.14,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2014,gener-desembre,3417,538.48,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2015,gener-desembre,3031,549.16,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2016,gener-desembre,3133,580.08,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2017,gener-desembre,3352,638.24,> 500 i <= 650 euros/mes
+Municipi,08015,Badalona,2018,gener-desembre,3769,688.56,> 650 euros/mes
+Municipi,08015,Badalona,2019,gener-desembre,3582,719.33,> 650 euros/mes
+Municipi,08015,Badalona,2020,gener-desembre,3068,736.78,> 650 euros/mes
+Municipi,08015,Badalona,2021,gener-desembre,3521,730.40,> 600 euros/mes
+Municipi,08015,Badalona,2022,gener-desembre,3702,808.02,> 600 euros/mes
+Municipi,08015,Badalona,2023,gener-desembre,3052,848.91,> 600 euros/mes
+Municipi,08015,Badalona,2024,gener-desembre,2666,883.35,> 600 euros/mes
+Municipi,08015,Badalona,2025,gener-desembre,2577,964.67,> 600 euros/mes
+Municipi,08019,Barcelona,2007,gener-desembre,24162,766.18,> 650 euros/mes
+Municipi,08019,Barcelona,2008,gener-desembre,27414,813.02,> 650 euros/mes
+Municipi,08019,Barcelona,2009,gener-desembre,32177,792.89,> 650 euros/mes
+Municipi,08019,Barcelona,2010,gener-desembre,36873,761.87,> 650 euros/mes
+Municipi,08019,Barcelona,2011,gener-desembre,38156,752.86,> 650 euros/mes
+Municipi,08019,Barcelona,2012,gener-desembre,41047,720.13,> 650 euros/mes
+Municipi,08019,Barcelona,2013,gener-desembre,44819,681.56,> 650 euros/mes
+Municipi,08019,Barcelona,2014,gener-desembre,44411,688.23,> 650 euros/mes
+Municipi,08019,Barcelona,2015,gener-desembre,40623,734.94,> 650 euros/mes
+Municipi,08019,Barcelona,2016,gener-desembre,42182,801.28,> 650 euros/mes
+Municipi,08019,Barcelona,2017,gener-desembre,49953,877.28,> 650 euros/mes
+Municipi,08019,Barcelona,2018,gener-desembre,53524,929.57,> 650 euros/mes
+Municipi,08019,Barcelona,2019,gener-desembre,51294,978.81,> 650 euros/mes
+Municipi,08019,Barcelona,2020,gener-desembre,40416,964.81,> 650 euros/mes
+Municipi,08019,Barcelona,2021,gener-desembre,57158,918.84,> 600 euros/mes
+Municipi,08019,Barcelona,2022,gener-desembre,47927,1026.86,> 600 euros/mes
+Municipi,08019,Barcelona,2023,gener-desembre,38683,1136.40,> 600 euros/mes
+Municipi,08019,Barcelona,2024,gener-desembre,32903,1147.22,> 600 euros/mes
+Municipi,08019,Barcelona,2025,gener-desembre,30789,1134.61,> 600 euros/mes
+Municipi,08056,Castelldefels,2007,gener-desembre,227,903.03,> 650 euros/mes
+Municipi,08056,Castelldefels,2008,gener-desembre,387,905.89,> 650 euros/mes
+Municipi,08056,Castelldefels,2009,gener-desembre,490,806.15,> 650 euros/mes
+Municipi,08056,Castelldefels,2010,gener-desembre,720,794.86,> 650 euros/mes
+Municipi,08056,Castelldefels,2011,gener-desembre,745,793.93,> 650 euros/mes
+Municipi,08056,Castelldefels,2012,gener-desembre,930,764.75,> 650 euros/mes
+Municipi,08056,Castelldefels,2013,gener-desembre,1128,694.07,> 650 euros/mes
+Municipi,08056,Castelldefels,2014,gener-desembre,1198,763.21,> 650 euros/mes
+Municipi,08056,Castelldefels,2015,gener-desembre,1111,805.65,> 650 euros/mes
+Municipi,08056,Castelldefels,2016,gener-desembre,1118,843.97,> 650 euros/mes
+Municipi,08056,Castelldefels,2017,gener-desembre,1222,913.77,> 650 euros/mes
+Municipi,08056,Castelldefels,2018,gener-desembre,1445,919.90,> 650 euros/mes
+Municipi,08056,Castelldefels,2019,gener-desembre,1396,1001.65,> 650 euros/mes
+Municipi,08056,Castelldefels,2020,gener-desembre,1150,1007.13,> 650 euros/mes
+Municipi,08056,Castelldefels,2021,gener-desembre,1492,975.60,> 600 euros/mes
+Municipi,08056,Castelldefels,2022,gener-desembre,1275,1039.95,> 600 euros/mes
+Municipi,08056,Castelldefels,2023,gener-desembre,1184,1109.95,> 600 euros/mes
+Municipi,08056,Castelldefels,2024,gener-desembre,916,1162.78,> 600 euros/mes
+Municipi,08056,Castelldefels,2025,gener-desembre,952,1139.01,> 600 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2007,gener-desembre,186,710.55,> 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2008,gener-desembre,246,765.80,> 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2009,gener-desembre,423,689.09,> 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2010,gener-desembre,752,631.46,> 500 i <= 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2011,gener-desembre,764,642.72,> 500 i <= 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2012,gener-desembre,862,624.29,> 500 i <= 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2013,gener-desembre,929,578.80,> 500 i <= 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2014,gener-desembre,881,581.14,> 500 i <= 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2015,gener-desembre,909,618.06,> 500 i <= 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2016,gener-desembre,806,643.88,> 500 i <= 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2017,gener-desembre,911,698.95,> 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2018,gener-desembre,1006,723.35,> 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2019,gener-desembre,973,773.11,> 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2020,gener-desembre,845,766.31,> 650 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2021,gener-desembre,904,729.71,> 600 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2022,gener-desembre,901,790.56,> 600 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2023,gener-desembre,720,859.18,> 600 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2024,gener-desembre,636,848.13,> 600 euros/mes
+Municipi,08266,Cerdanyola del Vallès,2025,gener-desembre,639,905.58,> 600 euros/mes
+Municipi,08073,Cornellà de Llobregat,2007,gener-desembre,654,602.27,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2008,gener-desembre,664,691.01,> 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2009,gener-desembre,858,654.00,> 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2010,gener-desembre,1000,619.44,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2011,gener-desembre,1230,611.88,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2012,gener-desembre,1440,559.58,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2013,gener-desembre,1497,532.58,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2014,gener-desembre,1426,513.75,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2015,gener-desembre,1279,537.03,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2016,gener-desembre,1299,566.36,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2017,gener-desembre,1574,602.45,> 500 i <= 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2018,gener-desembre,1682,664.95,> 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2019,gener-desembre,1682,696.35,> 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2020,gener-desembre,1335,699.58,> 650 euros/mes
+Municipi,08073,Cornellà de Llobregat,2021,gener-desembre,1771,695.50,> 600 euros/mes
+Municipi,08073,Cornellà de Llobregat,2022,gener-desembre,1631,723.23,> 600 euros/mes
+Municipi,08073,Cornellà de Llobregat,2023,gener-desembre,1324,790.39,> 600 euros/mes
+Municipi,08073,Cornellà de Llobregat,2024,gener-desembre,1214,771.84,> 600 euros/mes
+Municipi,08073,Cornellà de Llobregat,2025,gener-desembre,1105,792.74,> 600 euros/mes
+Municipi,08077,Esplugues de Llobregat,2007,gener-desembre,392,769.12,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2008,gener-desembre,446,824.47,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2009,gener-desembre,456,756.83,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2010,gener-desembre,636,694.53,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2011,gener-desembre,635,718.19,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2012,gener-desembre,643,693.35,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2013,gener-desembre,726,671.42,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2014,gener-desembre,692,636.51,> 500 i <= 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2015,gener-desembre,599,687.72,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2016,gener-desembre,614,740.45,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2017,gener-desembre,718,772.99,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2018,gener-desembre,853,814.91,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2019,gener-desembre,832,848.20,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2020,gener-desembre,732,912.14,> 650 euros/mes
+Municipi,08077,Esplugues de Llobregat,2021,gener-desembre,823,841.07,> 600 euros/mes
+Municipi,08077,Esplugues de Llobregat,2022,gener-desembre,731,900.90,> 600 euros/mes
+Municipi,08077,Esplugues de Llobregat,2023,gener-desembre,691,1063.77,> 600 euros/mes
+Municipi,08077,Esplugues de Llobregat,2024,gener-desembre,551,1145.53,> 600 euros/mes
+Municipi,08077,Esplugues de Llobregat,2025,gener-desembre,614,1390.25,> 600 euros/mes
+Municipi,08089,Gavà,2007,gener-desembre,178,648.14,> 500 i <= 650 euros/mes
+Municipi,08089,Gavà,2008,gener-desembre,237,787.28,> 650 euros/mes
+Municipi,08089,Gavà,2009,gener-desembre,295,753.93,> 650 euros/mes
+Municipi,08089,Gavà,2010,gener-desembre,429,679.21,> 650 euros/mes
+Municipi,08089,Gavà,2011,gener-desembre,406,736.18,> 650 euros/mes
+Municipi,08089,Gavà,2012,gener-desembre,499,679.44,> 650 euros/mes
+Municipi,08089,Gavà,2013,gener-desembre,689,657.78,> 650 euros/mes
+Municipi,08089,Gavà,2014,gener-desembre,585,686.77,> 650 euros/mes
+Municipi,08089,Gavà,2015,gener-desembre,601,716.15,> 650 euros/mes
+Municipi,08089,Gavà,2016,gener-desembre,494,749.79,> 650 euros/mes
+Municipi,08089,Gavà,2017,gener-desembre,620,820.29,> 650 euros/mes
+Municipi,08089,Gavà,2018,gener-desembre,737,843.41,> 650 euros/mes
+Municipi,08089,Gavà,2019,gener-desembre,721,888.67,> 650 euros/mes
+Municipi,08089,Gavà,2020,gener-desembre,611,937.64,> 650 euros/mes
+Municipi,08089,Gavà,2021,gener-desembre,689,909.68,> 600 euros/mes
+Municipi,08089,Gavà,2022,gener-desembre,673,929.44,> 600 euros/mes
+Municipi,08089,Gavà,2023,gener-desembre,690,976.09,> 600 euros/mes
+Municipi,08089,Gavà,2024,gener-desembre,497,1045.14,> 600 euros/mes
+Municipi,08089,Gavà,2025,gener-desembre,458,1087.61,> 600 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2007,gener-desembre,2638,640.70,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2008,gener-desembre,3131,696.87,> 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2009,gener-desembre,3926,656.22,> 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2010,gener-desembre,4485,606.18,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2011,gener-desembre,4689,589.26,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2012,gener-desembre,4894,565.62,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2013,gener-desembre,5916,515.65,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2014,gener-desembre,6268,504.44,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2015,gener-desembre,5077,521.68,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2016,gener-desembre,5242,554.74,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2017,gener-desembre,5762,608.25,> 500 i <= 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2018,gener-desembre,6355,653.27,> 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2019,gener-desembre,6135,697.24,> 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2020,gener-desembre,4830,702.84,> 650 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2021,gener-desembre,6118,688.74,> 600 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2022,gener-desembre,5451,731.31,> 600 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2023,gener-desembre,4661,794.87,> 600 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2024,gener-desembre,4199,837.32,> 600 euros/mes
+Municipi,08101,"Hospitalet de Llobregat, l'",2025,gener-desembre,3351,839.91,> 600 euros/mes
+Municipi,08125,Montcada i Reixac,2007,gener-desembre,208,591.22,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2008,gener-desembre,251,666.81,> 650 euros/mes
+Municipi,08125,Montcada i Reixac,2009,gener-desembre,261,632.47,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2010,gener-desembre,354,586.13,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2011,gener-desembre,431,565.42,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2012,gener-desembre,484,552.53,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2013,gener-desembre,465,513.63,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2014,gener-desembre,461,505.68,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2015,gener-desembre,475,517.28,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2016,gener-desembre,462,535.44,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2017,gener-desembre,459,556.63,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2018,gener-desembre,482,603.78,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2019,gener-desembre,475,636.95,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2020,gener-desembre,392,649.00,> 500 i <= 650 euros/mes
+Municipi,08125,Montcada i Reixac,2021,gener-desembre,466,644.54,> 600 euros/mes
+Municipi,08125,Montcada i Reixac,2022,gener-desembre,507,667.72,> 600 euros/mes
+Municipi,08125,Montcada i Reixac,2023,gener-desembre,452,694.11,> 600 euros/mes
+Municipi,08125,Montcada i Reixac,2024,gener-desembre,363,729.20,> 600 euros/mes
+Municipi,08125,Montcada i Reixac,2025,gener-desembre,313,730.87,> 600 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2007,gener-desembre,285,552.76,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2008,gener-desembre,341,579.27,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2009,gener-desembre,315,677.44,> 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2010,gener-desembre,438,610.42,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2011,gener-desembre,569,630.87,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2012,gener-desembre,661,603.45,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2013,gener-desembre,702,575.80,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2014,gener-desembre,755,577.10,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2015,gener-desembre,742,590.49,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2016,gener-desembre,715,612.85,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2017,gener-desembre,720,636.62,> 500 i <= 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2018,gener-desembre,895,710.22,> 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2019,gener-desembre,839,729.94,> 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2020,gener-desembre,785,750.33,> 650 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2021,gener-desembre,892,713.29,> 600 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2022,gener-desembre,851,765.69,> 600 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2023,gener-desembre,752,787.32,> 600 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2024,gener-desembre,562,836.64,> 600 euros/mes
+Municipi,08169,"Prat de Llobregat, el",2025,gener-desembre,588,841.32,> 600 euros/mes
+Municipi,08180,Ripollet,2007,gener-desembre,149,627.31,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2008,gener-desembre,204,683.55,> 650 euros/mes
+Municipi,08180,Ripollet,2009,gener-desembre,247,629.45,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2010,gener-desembre,367,594.37,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2011,gener-desembre,444,581.90,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2012,gener-desembre,500,562.49,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2013,gener-desembre,600,505.12,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2014,gener-desembre,570,494.15,> 350 i <= 500 euros/mes
+Municipi,08180,Ripollet,2015,gener-desembre,565,502.80,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2016,gener-desembre,510,509.55,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2017,gener-desembre,650,540.39,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2018,gener-desembre,601,616.33,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2019,gener-desembre,531,646.70,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2020,gener-desembre,479,635.76,> 500 i <= 650 euros/mes
+Municipi,08180,Ripollet,2021,gener-desembre,560,624.60,> 600 euros/mes
+Municipi,08180,Ripollet,2022,gener-desembre,481,663.80,> 600 euros/mes
+Municipi,08180,Ripollet,2023,gener-desembre,516,712.38,> 600 euros/mes
+Municipi,08180,Ripollet,2024,gener-desembre,352,724.94,> 600 euros/mes
+Municipi,08180,Ripollet,2025,gener-desembre,292,730.30,> 600 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2007,gener-desembre,794,580.84,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2008,gener-desembre,965,635.41,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2009,gener-desembre,1287,608.05,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2010,gener-desembre,1328,577.83,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2011,gener-desembre,1510,561.56,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2012,gener-desembre,1874,528.22,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2013,gener-desembre,1965,481.18,> 350 i <= 500 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2014,gener-desembre,2302,469.89,> 350 i <= 500 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2015,gener-desembre,1934,483.28,> 350 i <= 500 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2016,gener-desembre,1858,505.82,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2017,gener-desembre,1947,529.14,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2018,gener-desembre,2110,583.95,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2019,gener-desembre,2083,614.78,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2020,gener-desembre,1599,614.53,> 500 i <= 650 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2021,gener-desembre,1840,607.36,> 600 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2022,gener-desembre,1877,637.02,> 600 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2023,gener-desembre,1722,686.75,> 600 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2024,gener-desembre,1463,702.18,> 600 euros/mes
+Municipi,08245,Santa Coloma de Gramenet,2025,gener-desembre,1167,686.52,> 600 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2007,gener-desembre,185,630.84,> 500 i <= 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2008,gener-desembre,210,705.10,> 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2009,gener-desembre,313,716.78,> 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2010,gener-desembre,360,666.07,> 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2011,gener-desembre,359,630.78,> 500 i <= 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2012,gener-desembre,381,616.85,> 500 i <= 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2013,gener-desembre,479,550.68,> 500 i <= 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2014,gener-desembre,493,564.47,> 500 i <= 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2015,gener-desembre,497,559.15,> 500 i <= 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2016,gener-desembre,446,588.46,> 500 i <= 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2017,gener-desembre,414,654.08,> 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2018,gener-desembre,492,699.57,> 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2019,gener-desembre,489,713.95,> 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2020,gener-desembre,386,744.87,> 650 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2021,gener-desembre,447,750.37,> 600 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2022,gener-desembre,528,837.12,> 600 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2023,gener-desembre,480,806.81,> 600 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2024,gener-desembre,355,875.97,> 600 euros/mes
+Municipi,08194,Sant Adrià de Besòs,2025,gener-desembre,311,915.11,> 600 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2007,gener-desembre,530,1040.95,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2008,gener-desembre,935,935.39,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2009,gener-desembre,1258,878.27,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2010,gener-desembre,1352,867.93,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2011,gener-desembre,1473,858.49,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2012,gener-desembre,1540,855.00,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2013,gener-desembre,1696,868.68,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2014,gener-desembre,1663,858.32,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2015,gener-desembre,1587,897.54,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2016,gener-desembre,1513,996.07,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2017,gener-desembre,1975,1095.85,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2018,gener-desembre,2172,1149.55,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2019,gener-desembre,2232,1134.23,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2020,gener-desembre,1916,1177.85,> 650 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2021,gener-desembre,2277,1175.42,> 600 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2022,gener-desembre,1995,1240.95,> 600 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2023,gener-desembre,1722,1341.57,> 600 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2024,gener-desembre,1551,1430.52,> 600 euros/mes
+Municipi,08205,Sant Cugat del Vallès,2025,gener-desembre,1318,1427.23,> 600 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2007,gener-desembre,223,686.69,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2008,gener-desembre,332,735.16,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2009,gener-desembre,384,695.60,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2010,gener-desembre,424,677.31,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2011,gener-desembre,615,633.81,> 500 i <= 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2012,gener-desembre,619,612.60,> 500 i <= 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2013,gener-desembre,678,597.67,> 500 i <= 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2014,gener-desembre,690,583.60,> 500 i <= 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2015,gener-desembre,597,596.59,> 500 i <= 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2016,gener-desembre,613,632.70,> 500 i <= 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2017,gener-desembre,567,729.24,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2018,gener-desembre,632,756.08,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2019,gener-desembre,665,816.46,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2020,gener-desembre,569,817.83,> 650 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2021,gener-desembre,665,792.92,> 600 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2022,gener-desembre,681,826.18,> 600 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2023,gener-desembre,604,913.11,> 600 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2024,gener-desembre,564,899.42,> 600 euros/mes
+Municipi,08211,Sant Feliu de Llobregat,2025,gener-desembre,481,946.16,> 600 euros/mes
+Municipi,08221,Sant Just Desvern,2007,gener-desembre,156,996.18,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2008,gener-desembre,198,1082.88,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2009,gener-desembre,226,1048.28,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2010,gener-desembre,279,995.06,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2011,gener-desembre,270,990.53,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2012,gener-desembre,482,695.59,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2013,gener-desembre,315,824.11,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2014,gener-desembre,348,837.66,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2015,gener-desembre,344,941.59,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2016,gener-desembre,298,1003.18,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2017,gener-desembre,438,891.94,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2018,gener-desembre,363,1058.92,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2019,gener-desembre,420,1092.02,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2020,gener-desembre,509,1251.54,> 650 euros/mes
+Municipi,08221,Sant Just Desvern,2021,gener-desembre,582,1132.47,> 600 euros/mes
+Municipi,08221,Sant Just Desvern,2022,gener-desembre,552,1228.71,> 600 euros/mes
+Municipi,08221,Sant Just Desvern,2023,gener-desembre,447,1286.50,> 600 euros/mes
+Municipi,08221,Sant Just Desvern,2024,gener-desembre,335,1315.26,> 600 euros/mes
+Municipi,08221,Sant Just Desvern,2025,gener-desembre,299,1477.61,> 600 euros/mes

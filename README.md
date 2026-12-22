@@ -6,7 +6,9 @@ the average new rental contract, and how has that changed since 2014?**
 
 Built by [Abdullah Fasih](https://github.com/SocAbdul), Data Science student
 at UOC, Barcelona. Part of a weekly open-data portfolio series.
-Guía en español para no técnicos: [`docs/guia-asequibilidad-es.md`](docs/guia-asequibilidad-es.md).
+
+Plain-language guide: [Español](docs/guia-asequibilidad-es.md) ·
+[Català](docs/guia-assequibilitat-ca.md) · [English](docs/affordability-guide-en.md).
 
 ## Headline findings (verified from the sources below)
 

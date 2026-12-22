@@ -1,0 +1,85 @@
+territory,level,district,rent_2014_eur_month,rent_2019_eur_month,rent_2025_eur_month
+Barcelona,city,Barcelona,688.2,978.8,1134.6
+Ciutat Vella,district,Ciutat Vella,618.7,945.5,1018.9
+el Raval,neighbourhood,Ciutat Vella,577.9,850.1,957.3
+el Barri Gòtic,neighbourhood,Ciutat Vella,750.0,1097.3,1172.0
+la Barceloneta,neighbourhood,Ciutat Vella,563.1,899.4,881.0
+"Sant Pere, Santa Caterina i la Ribera",neighbourhood,Ciutat Vella,685.1,972.1,1081.1
+Eixample,district,Eixample,776.9,1093.7,1284.0
+el Fort Pienc,neighbourhood,Eixample,723.3,1012.4,1134.4
+la Sagrada Família,neighbourhood,Eixample,680.7,960.2,1107.0
+la Dreta de l'Eixample,neighbourhood,Eixample,945.9,1307.6,1596.4
+l'Antiga Esquerra de l'Eixample,neighbourhood,Eixample,843.9,1162.3,1389.2
+la Nova Esquerra de l'Eixample,neighbourhood,Eixample,732.1,1034.2,1203.3
+Sant Antoni,neighbourhood,Eixample,711.4,994.9,1118.4
+Sants-Montjuïc,district,Sants-Montjuïc,598.4,841.5,1001.0
+el Poble Sec - AEI Parc Montjuïc,neighbourhood,Sants-Montjuïc,582.6,837.1,942.6
+la Marina del Prat Vermell - AEI Zona Franca,neighbourhood,Sants-Montjuïc,450.0,374.3,1389.6
+la Marina de Port,neighbourhood,Sants-Montjuïc,527.3,723.8,885.1
+la Font de la Guatlla,neighbourhood,Sants-Montjuïc,644.6,865.9,1043.9
+Hostafrancs,neighbourhood,Sants-Montjuïc,593.9,830.6,961.2
+la Bordeta,neighbourhood,Sants-Montjuïc,611.4,861.8,1185.8
+Sants - Badal,neighbourhood,Sants-Montjuïc,597.3,881.1,942.9
+Sants,neighbourhood,Sants-Montjuïc,624.1,877.8,994.9
+Les Corts,district,Les Corts,853.0,1157.0,1334.7
+les Corts,neighbourhood,Les Corts,782.9,1097.2,1298.6
+la Maternitat i Sant Ramon,neighbourhood,Les Corts,760.3,973.6,1160.3
+Pedralbes,neighbourhood,Les Corts,1473.8,1860.6,1947.8
+Sarrià-Sant Gervasi,district,Sarrià-Sant Gervasi,978.0,1316.6,1603.7
+"Vallvidrera, el Tibidabo i les Planes",neighbourhood,Sarrià-Sant Gervasi,1134.3,1205.7,1613.6
+Sarrià,neighbourhood,Sarrià-Sant Gervasi,1041.2,1375.1,1667.0
+les Tres Torres,neighbourhood,Sarrià-Sant Gervasi,1323.9,1657.0,2014.0
+Sant Gervasi - la Bonanova,neighbourhood,Sarrià-Sant Gervasi,942.6,1301.1,1658.8
+Sant Gervasi - Galvany,neighbourhood,Sarrià-Sant Gervasi,1047.4,1387.8,1731.7
+el Putxet i el Farró,neighbourhood,Sarrià-Sant Gervasi,760.3,1086.4,1202.0
+Gràcia,district,Gràcia,673.9,957.7,1082.3
+Vallcarca i els Penitents,neighbourhood,Gràcia,665.5,925.0,1088.8
+el Coll,neighbourhood,Gràcia,555.9,767.5,905.6
+la Salut,neighbourhood,Gràcia,668.5,918.3,1068.7
+la Vila de Gràcia,neighbourhood,Gràcia,681.7,953.4,1089.9
+el Camp d'en Grassot i Gràcia Nova,neighbourhood,Gràcia,683.3,864.1,1105.3
+Horta-Guinardó,district,Horta-Guinardó,563.8,794.9,909.1
+el Baix Guinardó,neighbourhood,Horta-Guinardó,621.0,828.8,997.7
+Can Baró,neighbourhood,Horta-Guinardó,542.7,738.1,846.8
+el Guinardó,neighbourhood,Horta-Guinardó,581.4,809.1,958.5
+la Font d'en Fargues,neighbourhood,Horta-Guinardó,712.4,828.3,1044.5
+el Carmel,neighbourhood,Horta-Guinardó,495.0,685.1,781.1
+la Teixonera,neighbourhood,Horta-Guinardó,486.4,701.7,865.2
+Sant Genís dels Agudells,neighbourhood,Horta-Guinardó,553.9,730.9,831.3
+Montbau,neighbourhood,Horta-Guinardó,552.5,784.6,870.0
+la Vall d'Hebron,neighbourhood,Horta-Guinardó,699.4,864.6,976.2
+la Clota,neighbourhood,Horta-Guinardó,480.0,666.2,1073.7
+Horta,neighbourhood,Horta-Guinardó,567.2,785.0,896.7
+Nou Barris,district,Nou Barris,499.3,704.5,796.2
+Vilapicina i la Torre Llobeta,neighbourhood,Nou Barris,568.2,781.7,887.8
+Porta,neighbourhood,Nou Barris,529.5,724.3,818.8
+el Turó de la Peira,neighbourhood,Nou Barris,473.2,683.0,757.2
+Can Peguera,neighbourhood,Nou Barris,221.1,419.4,395.3
+la Guineueta,neighbourhood,Nou Barris,614.6,737.9,902.4
+Canyelles,neighbourhood,Nou Barris,536.4,716.6,791.0
+les Roquetes,neighbourhood,Nou Barris,450.8,622.6,701.3
+Verdun,neighbourhood,Nou Barris,487.9,645.3,759.2
+la Prosperitat,neighbourhood,Nou Barris,504.9,676.5,818.6
+la Trinitat Nova,neighbourhood,Nou Barris,434.4,580.8,636.1
+Torre Baró,neighbourhood,Nou Barris,334.5,512.5,577.5
+Ciutat Meridiana,neighbourhood,Nou Barris,372.8,506.4,600.8
+Vallbona,neighbourhood,Nou Barris,281.7,582.0,697.5
+Sant Andreu,district,Sant Andreu,575.2,796.3,903.6
+la Trinitat Vella,neighbourhood,Sant Andreu,422.9,602.9,681.9
+Baró de Viver,neighbourhood,Sant Andreu,241.1,486.2,554.8
+el Bon Pastor,neighbourhood,Sant Andreu,496.6,685.6,765.5
+Sant Andreu,neighbourhood,Sant Andreu,576.6,805.3,880.3
+la Sagrera,neighbourhood,Sant Andreu,607.0,817.3,979.2
+el Congrés i els Indians,neighbourhood,Sant Andreu,583.7,804.9,898.3
+Navas,neighbourhood,Sant Andreu,623.8,864.1,980.1
+Sant Martí,district,Sant Martí,640.8,941.7,1094.0
+el Camp de l'Arpa del Clot,neighbourhood,Sant Martí,598.8,856.0,981.6
+el Clot,neighbourhood,Sant Martí,624.8,904.1,966.3
+el Parc i la Llacuna del Poblenou,neighbourhood,Sant Martí,693.7,1014.7,1258.1
+la Vila Olímpica del Poblenou,neighbourhood,Sant Martí,1003.2,1376.6,1613.4
+el Poblenou,neighbourhood,Sant Martí,654.3,1002.8,1189.5
+Diagonal Mar i el Front Marítim del Poblenou,neighbourhood,Sant Martí,892.0,1372.4,1731.7
+el Besòs i el Maresme,neighbourhood,Sant Martí,477.1,752.4,756.2
+Provençals del Poblenou,neighbourhood,Sant Martí,639.6,982.0,1114.6
+Sant Martí de Provençals,neighbourhood,Sant Martí,633.8,806.8,1011.0
+la Verneda i la Pau,neighbourhood,Sant Martí,565.5,778.4,924.0
